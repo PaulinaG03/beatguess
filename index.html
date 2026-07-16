@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeatGuess</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PANTALLA DE INICIO -->
+  <div id="pantalla-inicio" class="pantalla activa">
+    <div class="contenido-centro">
+      <h1 class="titulo-principal">BeatGuess</h1>
+      <p class="descripcion">Escucha el fragmento e intenta adivinar<br>el nombre de la canción.</p>
+      <button class="btn-principal" onclick="iniciarJuego()">Empezar</button>
+    </div>
+  </div>
+
+  <!-- PANTALLA DEL JUEGO -->
+  <div id="pantalla-juego" class="pantalla">
+
+    <!-- Encabezado con intentos -->
+    <div class="encabezado">
+      <span class="etiqueta">INTENTOS</span>
+      <div id="burbujas-intentos" class="burbujas"></div>
+    </div>
+
+    <!-- Título centrado -->
+    <div class="zona-titulo">
+      <p class="titulo-juego">¿QUÉ CANCIÓN ES?</p>
+    </div>
+
+    <!-- Reproductor -->
+    <div class="zona-reproductor">
+      <div class="barra-progreso-contenedor">
+        <div id="barra-progreso" class="barra-progreso"></div>
+      </div>
+      <button id="btn-play" class="btn-play" onclick="reproducirFragmento()">▶</button>
+      <p id="estado-audio" class="estado-audio">Presiona play para escuchar</p>
+    </div>
+
+    <!-- Opciones de respuesta -->
+    <div id="zona-opciones" class="zona-opciones"></div>
+
+    <!-- Botón saltar -->
+    <button class="btn-secundario" onclick="saltarIntento()">Saltar intento →</button>
+
+  </div>
+
+  <!-- PANTALLA DE RESULTADO -->
+  <div id="pantalla-resultado" class="pantalla">
+    <div class="contenido-centro">
+      <p id="resultado-titulo" class="resultado-titulo">¡Correcto!</p>
+      <p id="resultado-cancion" class="resultado-cancion"></p>
+      <p id="resultado-artista" class="resultado-artista"></p>
+      <button class="btn-principal" onclick="siguienteRonda()">Siguiente canción</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
